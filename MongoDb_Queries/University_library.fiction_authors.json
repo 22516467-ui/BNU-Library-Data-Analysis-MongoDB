@@ -1,0 +1,700 @@
+[{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e8f"
+  },
+  "author": "Patterson, James",
+  "circulations": 13791
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e90"
+  },
+  "author": "Beaton, M. C",
+  "circulations": 8326
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e91"
+  },
+  "author": "Jacobs, Anna",
+  "circulations": 7534
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e92"
+  },
+  "author": "Roberts, Nora",
+  "circulations": 5267
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e93"
+  },
+  "author": "Steel, Danielle",
+  "circulations": 4983
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e94"
+  },
+  "author": "Child, Lee",
+  "circulations": 4289
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e95"
+  },
+  "author": "Robinson, Peter",
+  "circulations": 4235
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e96"
+  },
+  "author": "Baldacci, David",
+  "circulations": 4175
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e97"
+  },
+  "author": "Matthews, Carole",
+  "circulations": 3909
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e98"
+  },
+  "author": "Goodwin, Rosie",
+  "circulations": 3875
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e99"
+  },
+  "author": "Macomber, Debbie",
+  "circulations": 3681
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e9a"
+  },
+  "author": "Cleeves, Ann",
+  "circulations": 3585
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e9b"
+  },
+  "author": "Coben, Harlan",
+  "circulations": 3568
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e9c"
+  },
+  "author": "Connelly, Michael",
+  "circulations": 3467
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e9d"
+  },
+  "author": "Robb, J. D.,",
+  "circulations": 3408
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e9e"
+  },
+  "author": "Rankin, Ian",
+  "circulations": 3399
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7e9f"
+  },
+  "author": "McCall Smith, Alexander",
+  "circulations": 3286
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea0"
+  },
+  "author": "Lewis, Susan",
+  "circulations": 3254
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea1"
+  },
+  "author": "Marston, Edward",
+  "circulations": 3178
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea2"
+  },
+  "author": "McDermid, Val",
+  "circulations": 3142
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea3"
+  },
+  "author": "James, Peter",
+  "circulations": 3014
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea4"
+  },
+  "author": "Christie, Agatha",
+  "circulations": 2981
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea5"
+  },
+  "author": "Deaver, Jeffery,",
+  "circulations": 2939
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea6"
+  },
+  "author": "Flynn, Katie",
+  "circulations": 2928
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea7"
+  },
+  "author": "Barclay, Linwood",
+  "circulations": 2882
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea8"
+  },
+  "author": "Mansell, Jill",
+  "circulations": 2796
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ea9"
+  },
+  "author": "Jardine, Quintin",
+  "circulations": 2780
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eaa"
+  },
+  "author": "La Plante, Lynda",
+  "circulations": 2747
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eab"
+  },
+  "author": "Court, Dilly",
+  "circulations": 2735
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eac"
+  },
+  "author": "Archer, Jeffrey",
+  "circulations": 2713
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ead"
+  },
+  "author": "Grisham, John",
+  "circulations": 2608
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eae"
+  },
+  "author": "Billingham, Mark",
+  "circulations": 2584
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eaf"
+  },
+  "author": "King, Stephen",
+  "circulations": 2582
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb0"
+  },
+  "author": "Tope, Rebecca,",
+  "circulations": 2554
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb1"
+  },
+  "author": "James, Erica",
+  "circulations": 2552
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb2"
+  },
+  "author": "Fforde, Katie",
+  "circulations": 2512
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb3"
+  },
+  "author": "Rendell, Ruth",
+  "circulations": 2494
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb4"
+  },
+  "author": "Laurens, Stephanie",
+  "circulations": 2483
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb5"
+  },
+  "author": "Gerritsen, Tess",
+  "circulations": 2435
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb6"
+  },
+  "author": "Gregory, Philippa",
+  "circulations": 2433
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb7"
+  },
+  "author": "Evanovich, Janet",
+  "circulations": 2412
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb8"
+  },
+  "author": "Leather, Stephen",
+  "circulations": 2402
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eb9"
+  },
+  "author": "Cussler, Clive",
+  "circulations": 2384
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eba"
+  },
+  "author": "Diamond, Lucy",
+  "circulations": 2380
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ebb"
+  },
+  "author": "Leon, Donna",
+  "circulations": 2342
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ebc"
+  },
+  "author": "French, Nicci",
+  "circulations": 2262
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ebd"
+  },
+  "author": "May, Peter,",
+  "circulations": 2184
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ebe"
+  },
+  "author": "Perry, Anne",
+  "circulations": 2175
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ebf"
+  },
+  "author": "Cornwell, Patricia Daniels,",
+  "circulations": 2135
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec0"
+  },
+  "author": "Slaughter, Karin",
+  "circulations": 2100
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec1"
+  },
+  "author": "Nesbo, Jo",
+  "circulations": 2044
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec2"
+  },
+  "author": "McNab, Andy",
+  "circulations": 2014
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec3"
+  },
+  "author": "Picoult, Jodi",
+  "circulations": 2008
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec4"
+  },
+  "author": "Brett, Simon",
+  "circulations": 1995
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec5"
+  },
+  "author": "Booth, Stephen",
+  "circulations": 1993
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec6"
+  },
+  "author": "Sandford, John",
+  "circulations": 1976
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec7"
+  },
+  "author": "Hannah, Sophie",
+  "circulations": 1974
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec8"
+  },
+  "author": "Camilleri, Andrea",
+  "circulations": 1963
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ec9"
+  },
+  "author": "Harrod-Eagles, Cynthia",
+  "circulations": 1931
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eca"
+  },
+  "author": "Andrews, Lyn",
+  "circulations": 1918
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ecb"
+  },
+  "author": "Baker, Anne",
+  "circulations": 1911
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ecc"
+  },
+  "author": "Cornwell, Bernard",
+  "circulations": 1872
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ecd"
+  },
+  "author": "Higgins, Jack",
+  "circulations": 1828
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ece"
+  },
+  "author": "MacBride, Stuart",
+  "circulations": 1796
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ecf"
+  },
+  "author": "Grafton, Sue",
+  "circulations": 1795
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed0"
+  },
+  "author": "Gregson, J. M",
+  "circulations": 1790
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed1"
+  },
+  "author": "Pearse, Lesley",
+  "circulations": 1787
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed2"
+  },
+  "author": "Cox, Josephine",
+  "circulations": 1775
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed3"
+  },
+  "author": "Gardner, Lisa",
+  "circulations": 1744
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed4"
+  },
+  "author": "Ahern, Cecelia",
+  "circulations": 1707
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed5"
+  },
+  "author": "Murray, Annie",
+  "circulations": 1705
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed6"
+  },
+  "author": "Ryan, Chris",
+  "circulations": 1692
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed7"
+  },
+  "author": "Reichs, Kathy",
+  "circulations": 1680
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed8"
+  },
+  "author": "Clark, Mary Higgins",
+  "circulations": 1677
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ed9"
+  },
+  "author": "Kellerman, Jonathan",
+  "circulations": 1666
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eda"
+  },
+  "author": "O'Flanagan, Sheila",
+  "circulations": 1663
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7edb"
+  },
+  "author": "Dickinson, Margaret",
+  "circulations": 1639
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7edc"
+  },
+  "author": "Kelly, Cathy",
+  "circulations": 1638
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7edd"
+  },
+  "author": "Masterton, Graham",
+  "circulations": 1632
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ede"
+  },
+  "author": "Smith, Wilbur A",
+  "circulations": 1624
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7edf"
+  },
+  "author": "Lovesey, Peter",
+  "circulations": 1603
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee0"
+  },
+  "author": "Blair, Jessica",
+  "circulations": 1597
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee1"
+  },
+  "author": "Granger, Ann",
+  "circulations": 1575
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee2"
+  },
+  "author": "Box, C. J,",
+  "circulations": 1575
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee3"
+  },
+  "author": "Montefiore, Santa",
+  "circulations": 1549
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee4"
+  },
+  "author": "Binchy, Maeve",
+  "circulations": 1539
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee5"
+  },
+  "author": "Colgan, Jenny",
+  "circulations": 1534
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee6"
+  },
+  "author": "Mankell, Henning",
+  "circulations": 1531
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee7"
+  },
+  "author": "Rose, Karen",
+  "circulations": 1511
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee8"
+  },
+  "author": "Griffiths, Elly,",
+  "circulations": 1496
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ee9"
+  },
+  "author": "Bradford, Barbara Taylor",
+  "circulations": 1486
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eea"
+  },
+  "author": "Lee, Maureen",
+  "circulations": 1460
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eeb"
+  },
+  "author": "Moyes, Jojo",
+  "circulations": 1456
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eec"
+  },
+  "author": "Crais, Robert",
+  "circulations": 1453
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eed"
+  },
+  "author": "Patterson, James 1947-",
+  "circulations": 1439
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eee"
+  },
+  "author": "Atkinson, Kate,",
+  "circulations": 1428
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7eef"
+  },
+  "author": "Green, Jane",
+  "circulations": 1420
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ef0"
+  },
+  "author": "Scarrow, Simon",
+  "circulations": 1416
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ef1"
+  },
+  "author": "Hurley, Graham",
+  "circulations": 1413
+},
+{
+  "_id": {
+    "$oid": "6b0fde4ec3f75e3bf4ee7ef2"
+  },
+  "author": "Shaw, Rebecca",
+  "circulations": 1412
+}]
